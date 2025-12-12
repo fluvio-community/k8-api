@@ -29,7 +29,7 @@ base64 = { version = "0.22.1" }
 futures-util = { version = "0.3.21", features = ["io"] }
 rand = { version = "0.8.3" }
 rustls = { version = "0.23.11", optional = true }
-hyper = { version = "0.14.28", features = [
+hyper = { version = "0.14.32", features = [
     "client",
     "http1",
     "http2",
